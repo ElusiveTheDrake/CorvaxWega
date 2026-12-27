@@ -1,0 +1,417 @@
+# add humans when drawrfs marking group be separated from humans - not all of this working on dwarfs
+# region Chest
+
+- type: marking
+  id: ChestCutHere
+  bodyPart: Chest
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/chest.rsi
+    state: cuthere
+
+- type: marking
+  id: ChestHeavyTattoos
+  bodyPart: Chest
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/chest.rsi
+    state: heavy1
+  - sprite: _Wega/Mobs/Customization/tattoos/chest.rsi
+    state: heavy2
+  - sprite: _Wega/Mobs/Customization/tattoos/chest.rsi
+    state: heavy3
+
+- type: marking
+  id: TattooAnchor
+  bodyPart: Chest
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#3894C5"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/chest.rsi
+    state: anchor
+
+- type: marking
+  id: TattooCode1
+  bodyPart: Chest
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/chest.rsi
+    state: code1
+
+- type: marking
+  id: TattooCode2
+  bodyPart: Chest
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/chest.rsi
+    state: code2
+
+- type: marking
+  id: TattooCode3
+  bodyPart: Chest
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/chest.rsi
+    state: code3
+
+- type: marking
+  id: TattooDragon
+  bodyPart: Chest
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/chest.rsi
+    state: dragontattoo1
+  - sprite: _Wega/Mobs/Customization/tattoos/chest.rsi
+    state: dragontattoo2
+
+- type: marking
+  id: TattooVinesHumanoid
+  bodyPart: Chest
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#379d0e"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/chest.rsi
+    state: vines
+
+# endregion
+# region RArm
+
+- type: marking
+  id: ArmDollJointsTattooRight
+  bodyPart: RArm
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/rarm.rsi
+    state: doll
+
+- type: marking
+  id: ArmHeavyTattoosRight
+  bodyPart: RArm
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/rarm.rsi
+    state: heavy1
+  - sprite: _Wega/Mobs/Customization/tattoos/rarm.rsi
+    state: heavy2
+
+- type: marking
+  id: TattooCode4
+  bodyPart: RArm
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  followSkinColor: false
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/rarm.rsi
+    state: code4
+
+- type: marking
+  id: TattooCode5
+  bodyPart: RArm
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  followSkinColor: false
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/rarm.rsi
+    state: code5
+
+- type: marking
+  id: TattooHeartR
+  bodyPart: RArm
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  followSkinColor: false
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ff254c"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/rarm.rsi
+    state: heart
+
+# endregion
+# region RHand
+
+- type: marking
+  id: HandDollJointsTattooRight
+  bodyPart: RHand
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/rhand.rsi
+    state: doll
+
+- type: marking
+  id: HandHeavyTattoosRight
+  bodyPart: RHand
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/rhand.rsi
+    state: heavy1
+  - sprite: _Wega/Mobs/Customization/tattoos/rhand.rsi
+    state: heavy2
+
+# endregion
+# region LArm
+
+- type: marking
+  id: ArmDollJointsTattooLeft
+  bodyPart: LArm
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/larm.rsi
+    state: doll
+
+- type: marking
+  id: ArmHeavyTattoosLeft
+  bodyPart: LArm
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/larm.rsi
+    state: heavy1
+  - sprite: _Wega/Mobs/Customization/tattoos/larm.rsi
+    state: heavy2
+
+- type: marking
+  id: TattooHeartL
+  bodyPart: LArm
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  followSkinColor: false
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ff254c"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/larm.rsi
+    state: heart
+
+# endregion
+# region LHand
+
+- type: marking
+  id: HandDollJointsTattooLeft
+  bodyPart: LHand
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/lhand.rsi
+    state: doll
+
+- type: marking
+  id: HandHeavyTattoosLeft
+  bodyPart: LHand
+  groupWhitelist: [Reptilian, Arachnid, Felinid, Feroxi, Tajaran, Shadekin, Demon, Skrell, Ariral, Vulpkanin]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/lhand.rsi
+    state: heavy1
+  - sprite: _Wega/Mobs/Customization/tattoos/lhand.rsi
+    state: heavy2
+
+# endregion
+# region RLeg
+
+- type: marking
+  id: LegDollJointsTattooRight
+  bodyPart: RLeg
+  groupWhitelist: [Arachnid, Felinid, Shadekin, Demon, Skrell]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/rleg.rsi
+    state: doll
+
+- type: marking
+  id: LegHeavyTattoosRight
+  bodyPart: RLeg
+  groupWhitelist: [Arachnid, Felinid, Shadekin, Demon, Skrell]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/rleg.rsi
+    state: heavy1
+  - sprite: _Wega/Mobs/Customization/tattoos/rleg.rsi
+    state: heavy2
+
+# endregion
+# region RFoot
+
+- type: marking
+  id: FootDollJointsTattooRight
+  bodyPart: RFoot
+  groupWhitelist: [Arachnid, Felinid, Shadekin, Demon, Skrell]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/rfoot.rsi
+    state: doll
+
+- type: marking
+  id: FootHeavyTattoosRight
+  bodyPart: RFoot
+  groupWhitelist: [Arachnid, Felinid, Shadekin, Demon, Skrell]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/rfoot.rsi
+    state: heavy1
+  - sprite: _Wega/Mobs/Customization/tattoos/rfoot.rsi
+    state: heavy2
+
+# endregion
+# region LLeg
+
+- type: marking
+  id: LegDollJointsTattooLeft
+  bodyPart: LLeg
+  groupWhitelist: [Arachnid, Felinid, Shadekin, Demon, Skrell]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/lleg.rsi
+    state: doll
+
+- type: marking
+  id: LegHeavyTattoosLeft
+  bodyPart: LLeg
+  groupWhitelist: [Arachnid, Felinid, Shadekin, Demon, Skrell]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/lleg.rsi
+    state: heavy1
+  - sprite: _Wega/Mobs/Customization/tattoos/lleg.rsi
+    state: heavy2
+
+# endregion
+# region LFoot
+
+- type: marking
+  id: FootDollJointsTattooLeft
+  bodyPart: LFoot
+  groupWhitelist: [Arachnid, Felinid, Shadekin, Demon, Skrell]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/lfoot.rsi
+    state: doll
+
+- type: marking
+  id: FootHeavyTattoosLeft
+  bodyPart: LFoot
+  groupWhitelist: [Arachnid, Felinid, Shadekin, Demon, Skrell]
+  coloring:
+    default:
+      type:
+        !type:TattooColoring
+      fallbackColor: "#666666"
+  sprites:
+  - sprite: _Wega/Mobs/Customization/tattoos/lfoot.rsi
+    state: heavy1
+  - sprite: _Wega/Mobs/Customization/tattoos/lfoot.rsi
+    state: heavy2
+
+# endregion

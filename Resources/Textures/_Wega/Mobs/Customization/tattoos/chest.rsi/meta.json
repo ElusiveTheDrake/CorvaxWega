@@ -1,0 +1,55 @@
+{
+    "version": 1,
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "copyright": "anchor, code, dragontattoo, vines, and vitiligo by crocodilecarousel (github). cuthere and heavy  by Sha-Seng (GitHub).",
+    "license": "CC-BY-SA-3.0",
+    "states": [
+        {
+            "name": "anchor",
+            "directions": 4
+        },
+        {
+            "name": "code1",
+            "directions": 4
+        },
+        {
+            "name": "code2",
+            "directions": 4
+        },
+        {
+            "name": "code3",
+            "directions": 4
+        },
+        {
+            "name": "cuthere",
+            "directions": 4
+        },
+        {
+            "name": "dragontattoo1",
+            "directions": 4
+        },
+        {
+            "name": "dragontattoo2",
+            "directions": 4
+        },
+        {
+            "name": "heavy1",
+            "directions": 4
+        },
+        {
+            "name": "heavy2",
+            "directions": 4
+        },
+        {
+            "name": "heavy3",
+            "directions": 4
+        },
+        {
+            "name": "vines",
+            "directions": 4
+        }
+    ]
+}
